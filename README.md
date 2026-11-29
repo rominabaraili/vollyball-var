@@ -16,15 +16,7 @@ and automatic IN/OUT line-calling.
 | `docs/VAR_Progress_Update.docx` | Current progress, task allocation and next steps |
 | `docs/VAR_Weekly_Update.docx` | Weekly presentation notes |
 
-## Team
 
-| Member | Area |
-|---|---|
-| Zenith Uprety | Hardware and camera setup |
-| Name 1 | Networking and system setup |
-| Name 2 | Replay software and dashboard |
-| Name 3 | Automatic line-calling |
-| Name 4 | Research, testing and documentation |
 
 ## Try the app without a camera
 
